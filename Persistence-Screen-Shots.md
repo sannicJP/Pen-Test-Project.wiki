@@ -1,5 +1,5 @@
 
-![image](https://github.com/sannicJP/Pen-Test-LAB/assets/161343927/861f886e-3677-4998-9a9c-f5c7a9a548f5)
+![image](https://github.com/sannicJP/Pen-Test-LAB/assets/161343927/9fd45a1c-ea66-4448-8350-3f816af015ee)
 
 ![image](https://github.com/sannicJP/Pen-Test-LAB/assets/161343927/b574acd6-5e41-409f-b3e2-9e42ee3a8fd1)
 
