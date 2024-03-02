@@ -4,6 +4,8 @@ Welcome to the Pen-Test-LAB wiki!
 Port Fowarding Rule
 ![image](https://github.com/sannicJP/Pen-Test-LAB/assets/161343927/4e090b01-0c1a-4801-bc2a-882e740b2c06)
 
+![image](https://github.com/sannicJP/Pen-Test-LAB/assets/161343927/861f886e-3677-4998-9a9c-f5c7a9a548f5)
+
 (VICTIM) example for line # 19
 ![image](https://github.com/sannicJP/Pen-Test-LAB/assets/161343927/2190122a-e47d-419a-a86a-339c1df03fd2)
 
